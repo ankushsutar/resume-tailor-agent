@@ -1,0 +1,13 @@
+# Node
+resume-tailor-agent/node_modules
+resume-tailor-agent/uploads
+resume-tailor-agent/exports
+
+# Angular
+resume-tailor-ui/node_modules
+resume-tailor-ui/dist
+resume-tailor-ui/.angular
+
+# Common
+.env
+.vscode
